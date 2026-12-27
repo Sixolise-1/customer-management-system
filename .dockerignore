@@ -1,0 +1,13 @@
+target/
+.git/
+.gitignore
+.vscode/
+.idea/
+*.iml
+.mvn/
+mvnw
+mvnw.cmd
+README.md
+docker-compose.yml
+Dockerfile
+.env
